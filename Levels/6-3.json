@@ -1,0 +1,29 @@
+{
+  "id": "6-3", "name": "World 6-3", "world": 6, "level": 3, "width": 200, "height": 15, "type": "Overworld", "timeLimit": 300, "background": "sky_night", "music": "overworld", "playerSpawn": { "x": 40, "y": 192 },
+  "tileLayers": [{ "name": "Main", "zOrder": 1, "tiles": "" }],
+  "entities": [
+    { "type": "koopa_red", "position": { "x": 240, "y": 64 } },
+    { "type": "bulletbill", "position": { "x": 384, "y": 80 } },
+    { "type": "koopa_green", "position": { "x": 544, "y": 96 } },
+    { "type": "koopa_red", "position": { "x": 704, "y": 64 } },
+    { "type": "bulletbill", "position": { "x": 864, "y": 112 } },
+    { "type": "koopa_green", "position": { "x": 1024, "y": 80 } },
+    { "type": "koopa_red", "position": { "x": 1184, "y": 96 } },
+    { "type": "bulletbill", "position": { "x": 1344, "y": 64 } },
+    { "type": "koopa_green", "position": { "x": 1504, "y": 80 } },
+    { "type": "questionblock", "position": { "x": 320, "y": 96 }, "properties": { "contents": "mushroom" } },
+    { "type": "questionblock", "position": { "x": 960, "y": 80 }, "properties": { "contents": "coin" } },
+    { "type": "treeplatform", "position": { "x": 176, "y": 80 }, "properties": { "width": 48 } },
+    { "type": "treeplatform", "position": { "x": 320, "y": 112 }, "properties": { "width": 64 } },
+    { "type": "treeplatform", "position": { "x": 480, "y": 80 }, "properties": { "width": 48 } },
+    { "type": "treeplatform", "position": { "x": 640, "y": 112 }, "properties": { "width": 80 } },
+    { "type": "treeplatform", "position": { "x": 800, "y": 80 }, "properties": { "width": 48 } },
+    { "type": "treeplatform", "position": { "x": 960, "y": 96 }, "properties": { "width": 64 } },
+    { "type": "treeplatform", "position": { "x": 1120, "y": 112 }, "properties": { "width": 48 } },
+    { "type": "treeplatform", "position": { "x": 1280, "y": 80 }, "properties": { "width": 80 } },
+    { "type": "treeplatform", "position": { "x": 1440, "y": 96 }, "properties": { "width": 48 } },
+    { "type": "balancelift", "position": { "x": 416, "y": 128 }, "properties": { "length": 80 } },
+    { "type": "balancelift", "position": { "x": 1056, "y": 128 }, "properties": { "length": 80 } },
+    { "type": "flagpole", "position": { "x": 1728, "y": 48 } }
+  ], "warps": []
+}

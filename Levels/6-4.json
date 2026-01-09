@@ -1,0 +1,31 @@
+{
+  "id": "6-4", "name": "World 6-4", "world": 6, "level": 4, "width": 200, "height": 15, "type": "Castle", "timeLimit": 300, "background": "castle", "music": "castle", "playerSpawn": { "x": 40, "y": 176 },
+  "tileLayers": [{ "name": "Main", "zOrder": 1, "tiles": "" }],
+  "entities": [
+    { "type": "firebar", "position": { "x": 224, "y": 128 }, "properties": { "length": 8, "speed": 2.5, "clockwise": true } },
+    { "type": "firebar", "position": { "x": 352, "y": 128 }, "properties": { "length": 8, "speed": 2.5, "clockwise": false } },
+    { "type": "firebar", "position": { "x": 480, "y": 160 }, "properties": { "length": 10, "speed": 2, "clockwise": true } },
+    { "type": "firebar", "position": { "x": 608, "y": 128 }, "properties": { "length": 8, "speed": 2.5, "clockwise": false } },
+    { "type": "firebar", "position": { "x": 736, "y": 128 }, "properties": { "length": 10, "speed": 2, "clockwise": true } },
+    { "type": "firebar", "position": { "x": 864, "y": 160 }, "properties": { "length": 8, "speed": 2.5, "clockwise": false } },
+    { "type": "firebar", "position": { "x": 992, "y": 128 }, "properties": { "length": 10, "speed": 2, "clockwise": true } },
+    { "type": "firebar", "position": { "x": 1120, "y": 128 }, "properties": { "length": 8, "speed": 2.5, "clockwise": false } },
+    { "type": "firebar", "position": { "x": 1248, "y": 160 }, "properties": { "length": 10, "speed": 2, "clockwise": true } },
+    { "type": "firebar", "position": { "x": 1376, "y": 128 }, "properties": { "length": 8, "speed": 2.5, "clockwise": false } },
+    { "type": "firebar", "position": { "x": 1632, "y": 128 }, "properties": { "length": 12, "speed": 2.5, "clockwise": true } },
+    { "type": "lavapit", "position": { "x": 160, "y": 208 }, "properties": { "width": 48 } },
+    { "type": "lavapit", "position": { "x": 288, "y": 208 }, "properties": { "width": 80 } },
+    { "type": "lavapit", "position": { "x": 416, "y": 208 }, "properties": { "width": 48 } },
+    { "type": "lavapit", "position": { "x": 544, "y": 208 }, "properties": { "width": 80 } },
+    { "type": "lavapit", "position": { "x": 672, "y": 208 }, "properties": { "width": 48 } },
+    { "type": "lavapit", "position": { "x": 800, "y": 208 }, "properties": { "width": 80 } },
+    { "type": "lavapit", "position": { "x": 928, "y": 208 }, "properties": { "width": 48 } },
+    { "type": "lavapit", "position": { "x": 1056, "y": 208 }, "properties": { "width": 80 } },
+    { "type": "lavapit", "position": { "x": 1184, "y": 208 }, "properties": { "width": 48 } },
+    { "type": "lavapit", "position": { "x": 1504, "y": 208 }, "properties": { "width": 96 } },
+    { "type": "bowser", "position": { "x": 1952, "y": 160 } },
+    { "type": "axe", "position": { "x": 2112, "y": 160 } },
+    { "type": "bridge", "position": { "x": 1920, "y": 192 }, "properties": { "width": 208 } },
+    { "type": "toad", "position": { "x": 2240, "y": 176 } }
+  ], "warps": []
+}

@@ -1,0 +1,46 @@
+{
+  "id": "2-3",
+  "name": "World 2-3",
+  "world": 2,
+  "level": 3,
+  "width": 200,
+  "height": 15,
+  "type": "Overworld",
+  "timeLimit": 300,
+  "background": "sky",
+  "music": "overworld",
+  "playerSpawn": { "x": 40, "y": 192 },
+  "tileLayers": [
+    { "name": "Background", "zOrder": 0, "tiles": "" },
+    { "name": "Main", "zOrder": 1, "tiles": "" }
+  ],
+  "entities": [
+    { "type": "cheep", "position": { "x": 320, "y": 208 }, "properties": { "jumping": true } },
+    { "type": "cheep", "position": { "x": 480, "y": 208 }, "properties": { "jumping": true } },
+    { "type": "cheep", "position": { "x": 640, "y": 208 }, "properties": { "jumping": true } },
+    { "type": "cheep", "position": { "x": 800, "y": 208 }, "properties": { "jumping": true } },
+    { "type": "cheep", "position": { "x": 960, "y": 208 }, "properties": { "jumping": true } },
+    { "type": "cheep", "position": { "x": 1120, "y": 208 }, "properties": { "jumping": true } },
+    { "type": "cheep", "position": { "x": 1280, "y": 208 }, "properties": { "jumping": true } },
+    { "type": "cheep", "position": { "x": 1440, "y": 208 }, "properties": { "jumping": true } },
+    { "type": "cheep", "position": { "x": 1600, "y": 208 }, "properties": { "jumping": true } },
+    { "type": "cheep", "position": { "x": 1760, "y": 208 }, "properties": { "jumping": true } },
+    { "type": "koopa_red", "position": { "x": 416, "y": 80 } },
+    { "type": "koopa_red", "position": { "x": 736, "y": 96 } },
+    { "type": "koopa_green", "position": { "x": 1056, "y": 112 } },
+    { "type": "koopa_red", "position": { "x": 1376, "y": 80 } },
+    
+    { "type": "questionblock", "position": { "x": 352, "y": 112 }, "properties": { "contents": "mushroom" } },
+    { "type": "questionblock", "position": { "x": 1200, "y": 96 }, "properties": { "contents": "coin" } },
+    
+    { "type": "bridgeplatform", "position": { "x": 256, "y": 96 }, "properties": { "width": 80 } },
+    { "type": "bridgeplatform", "position": { "x": 512, "y": 112 }, "properties": { "width": 64 } },
+    { "type": "bridgeplatform", "position": { "x": 704, "y": 96 }, "properties": { "width": 96 } },
+    { "type": "bridgeplatform", "position": { "x": 1024, "y": 128 }, "properties": { "width": 80 } },
+    { "type": "bridgeplatform", "position": { "x": 1344, "y": 96 }, "properties": { "width": 64 } },
+    { "type": "bridgeplatform", "position": { "x": 1568, "y": 112 }, "properties": { "width": 96 } },
+    
+    { "type": "flagpole", "position": { "x": 1936, "y": 48 } }
+  ],
+  "warps": []
+}

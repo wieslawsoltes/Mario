@@ -1,0 +1,51 @@
+{
+  "id": "4-2",
+  "name": "World 4-2",
+  "world": 4,
+  "level": 2,
+  "width": 256,
+  "height": 15,
+  "type": "Underground",
+  "timeLimit": 400,
+  "background": "underground",
+  "music": "underground",
+  "playerSpawn": { "x": 40, "y": 192 },
+  "tileLayers": [
+    { "name": "Background", "zOrder": 0, "tiles": "" },
+    { "name": "Main", "zOrder": 1, "tiles": "" }
+  ],
+  "entities": [
+    { "type": "goomba", "position": { "x": 256, "y": 192 } },
+    { "type": "goomba", "position": { "x": 272, "y": 192 } },
+    { "type": "buzzybeetle", "position": { "x": 480, "y": 192 } },
+    { "type": "buzzybeetle", "position": { "x": 496, "y": 192 } },
+    { "type": "koopa_green", "position": { "x": 704, "y": 192 } },
+    { "type": "goomba", "position": { "x": 928, "y": 192 } },
+    { "type": "goomba", "position": { "x": 944, "y": 192 } },
+    { "type": "buzzybeetle", "position": { "x": 1152, "y": 192 } },
+    { "type": "buzzybeetle", "position": { "x": 1168, "y": 192 } },
+    { "type": "buzzybeetle", "position": { "x": 1184, "y": 192 } },
+    { "type": "koopa_green", "position": { "x": 1376, "y": 192 } },
+    { "type": "goomba", "position": { "x": 1600, "y": 192 } },
+    { "type": "goomba", "position": { "x": 1616, "y": 192 } },
+    { "type": "piranha", "position": { "x": 1024, "y": 168 } },
+    { "type": "piranha", "position": { "x": 1792, "y": 168 } },
+    
+    { "type": "questionblock", "position": { "x": 176, "y": 144 }, "properties": { "contents": "mushroom" } },
+    { "type": "questionblock", "position": { "x": 576, "y": 144 }, "properties": { "contents": "coin" } },
+    { "type": "questionblock", "position": { "x": 592, "y": 144 }, "properties": { "contents": "coin" } },
+    { "type": "questionblock", "position": { "x": 1248, "y": 144 }, "properties": { "contents": "fireflower" } },
+    
+    { "type": "brick", "position": { "x": 560, "y": 144 } },
+    { "type": "brick", "position": { "x": 608, "y": 144 } },
+    { "type": "brick", "position": { "x": 848, "y": 144 }, "properties": { "contents": "star" } },
+    { "type": "brick", "position": { "x": 1456, "y": 144 }, "properties": { "contents": "multicoin", "coinCount": 10 } },
+    
+    { "type": "pipe", "position": { "x": 1008, "y": 176 }, "properties": { "height": 2 } },
+    { "type": "pipe", "position": { "x": 1776, "y": 144 }, "properties": { "height": 4 } },
+    { "type": "pipe", "position": { "x": 2048, "y": 176 }, "properties": { "height": 2, "targetLevel": "4-2-warp" } },
+    
+    { "type": "liftplatform", "position": { "x": 1872, "y": 128 } }
+  ],
+  "warps": []
+}

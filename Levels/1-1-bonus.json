@@ -1,0 +1,47 @@
+{
+  "id": "1-1-bonus",
+  "name": "World 1-1 Bonus Area",
+  "world": 1,
+  "level": 1,
+  "width": 16,
+  "height": 11,
+  "type": "Underground",
+  "timeLimit": 400,
+  "background": "underground",
+  "music": "underground",
+  "playerSpawn": { "x": 32, "y": 144 },
+  "tileLayers": [
+    {
+      "name": "Background",
+      "zOrder": 0,
+      "tiles": ""
+    },
+    {
+      "name": "Main",
+      "zOrder": 1,
+      "tiles": ""
+    }
+  ],
+  "entities": [
+    { "type": "coin", "position": { "x": 48, "y": 128 } },
+    { "type": "coin", "position": { "x": 64, "y": 128 } },
+    { "type": "coin", "position": { "x": 80, "y": 128 } },
+    { "type": "coin", "position": { "x": 96, "y": 128 } },
+    { "type": "coin", "position": { "x": 112, "y": 128 } },
+    { "type": "coin", "position": { "x": 128, "y": 128 } },
+    { "type": "coin", "position": { "x": 144, "y": 128 } },
+    { "type": "coin", "position": { "x": 160, "y": 128 } },
+    { "type": "coin", "position": { "x": 176, "y": 128 } },
+    { "type": "coin", "position": { "x": 192, "y": 128 } },
+    
+    { "type": "pipe", "position": { "x": 208, "y": 128 }, "properties": { "targetLevel": "1-1", "targetPosition": { "x": 2656, "y": 160 }, "entryDirection": "right" } }
+  ],
+  "warps": [
+    {
+      "source": { "x": 208, "y": 128 },
+      "targetLevel": "1-1",
+      "target": { "x": 2656, "y": 160 },
+      "entryDirection": "right"
+    }
+  ]
+}

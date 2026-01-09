@@ -1,0 +1,58 @@
+{
+  "id": "1-3",
+  "name": "World 1-3",
+  "world": 1,
+  "level": 3,
+  "width": 200,
+  "height": 15,
+  "type": "Overworld",
+  "timeLimit": 300,
+  "background": "sky",
+  "music": "overworld",
+  "playerSpawn": { "x": 40, "y": 192 },
+  "tileLayers": [
+    {
+      "name": "Background",
+      "zOrder": 0,
+      "tiles": ""
+    },
+    {
+      "name": "Main",
+      "zOrder": 1,
+      "tiles": ""
+    }
+  ],
+  "entities": [
+    { "type": "koopa_red", "position": { "x": 272, "y": 48 } },
+    { "type": "koopa_green", "position": { "x": 480, "y": 128 } },
+    { "type": "koopa_red", "position": { "x": 736, "y": 80 } },
+    { "type": "koopa_green", "position": { "x": 1056, "y": 96 } },
+    { "type": "koopa_green", "position": { "x": 1184, "y": 96 } },
+    { "type": "koopa_green", "position": { "x": 1600, "y": 48 } },
+    { "type": "koopa_green", "position": { "x": 2016, "y": 48 } },
+    { "type": "koopa_red", "position": { "x": 2112, "y": 112 } },
+    { "type": "koopa_red", "position": { "x": 2304, "y": 64 } },
+    { "type": "koopa_red", "position": { "x": 2448, "y": 48 } },
+    
+    { "type": "questionblock", "position": { "x": 416, "y": 96 }, "properties": { "contents": "mushroom" } },
+    { "type": "questionblock", "position": { "x": 1056, "y": 64 }, "properties": { "contents": "coin" } },
+    { "type": "questionblock", "position": { "x": 1840, "y": 96 }, "properties": { "contents": "coin" } },
+    
+    { "type": "treeplatform", "position": { "x": 192, "y": 64 } },
+    { "type": "treeplatform", "position": { "x": 320, "y": 96 } },
+    { "type": "treeplatform", "position": { "x": 528, "y": 128 } },
+    { "type": "treeplatform", "position": { "x": 768, "y": 80 } },
+    { "type": "treeplatform", "position": { "x": 1024, "y": 112 } },
+    { "type": "treeplatform", "position": { "x": 1280, "y": 80 } },
+    { "type": "treeplatform", "position": { "x": 1536, "y": 64 } },
+    { "type": "treeplatform", "position": { "x": 1952, "y": 64 } },
+    { "type": "treeplatform", "position": { "x": 2080, "y": 128 } },
+    { "type": "treeplatform", "position": { "x": 2256, "y": 80 } },
+    
+    { "type": "movingplatform", "position": { "x": 1152, "y": 128 }, "properties": { "direction": "vertical" } },
+    { "type": "movingplatform", "position": { "x": 1792, "y": 112 }, "properties": { "direction": "horizontal" } },
+    
+    { "type": "flagpole", "position": { "x": 2592, "y": 48 } }
+  ],
+  "warps": []
+}

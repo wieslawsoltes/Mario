@@ -1,0 +1,26 @@
+{
+  "id": "5-3", "name": "World 5-3", "world": 5, "level": 3, "width": 200, "height": 15, "type": "Overworld", "timeLimit": 300, "background": "sky", "music": "overworld", "playerSpawn": { "x": 40, "y": 192 },
+  "tileLayers": [{ "name": "Main", "zOrder": 1, "tiles": "" }],
+  "entities": [
+    { "type": "koopa_red", "position": { "x": 256, "y": 64 } },
+    { "type": "bulletbill", "position": { "x": 448, "y": 96 } },
+    { "type": "koopa_green", "position": { "x": 608, "y": 80 } },
+    { "type": "koopa_red", "position": { "x": 832, "y": 96 } },
+    { "type": "bulletbill", "position": { "x": 1024, "y": 112 } },
+    { "type": "koopa_green", "position": { "x": 1184, "y": 64 } },
+    { "type": "koopa_red", "position": { "x": 1408, "y": 80 } },
+    { "type": "koopa_green", "position": { "x": 1600, "y": 96 } },
+    { "type": "questionblock", "position": { "x": 352, "y": 96 }, "properties": { "contents": "mushroom" } },
+    { "type": "questionblock", "position": { "x": 960, "y": 80 }, "properties": { "contents": "coin" } },
+    { "type": "treeplatform", "position": { "x": 192, "y": 80 }, "properties": { "width": 48 } },
+    { "type": "treeplatform", "position": { "x": 352, "y": 112 }, "properties": { "width": 64 } },
+    { "type": "treeplatform", "position": { "x": 512, "y": 96 }, "properties": { "width": 48 } },
+    { "type": "treeplatform", "position": { "x": 704, "y": 112 }, "properties": { "width": 80 } },
+    { "type": "treeplatform", "position": { "x": 880, "y": 80 }, "properties": { "width": 48 } },
+    { "type": "treeplatform", "position": { "x": 1056, "y": 128 }, "properties": { "width": 64 } },
+    { "type": "treeplatform", "position": { "x": 1232, "y": 80 }, "properties": { "width": 48 } },
+    { "type": "treeplatform", "position": { "x": 1408, "y": 96 }, "properties": { "width": 80 } },
+    { "type": "treeplatform", "position": { "x": 1584, "y": 112 }, "properties": { "width": 48 } },
+    { "type": "flagpole", "position": { "x": 1824, "y": 48 } }
+  ], "warps": []
+}

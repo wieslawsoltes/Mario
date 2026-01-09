@@ -1,0 +1,33 @@
+{
+  "id": "7-1", "name": "World 7-1", "world": 7, "level": 1, "width": 256, "height": 15, "type": "Overworld", "timeLimit": 400, "background": "sky", "music": "overworld", "playerSpawn": { "x": 40, "y": 192 },
+  "tileLayers": [{ "name": "Main", "zOrder": 1, "tiles": "" }],
+  "entities": [
+    { "type": "bulletbill", "position": { "x": 320, "y": 160 } },
+    { "type": "bulletbill", "position": { "x": 640, "y": 160 } },
+    { "type": "bulletbill", "position": { "x": 960, "y": 160 } },
+    { "type": "bulletbill", "position": { "x": 1280, "y": 160 } },
+    { "type": "hammerbro", "position": { "x": 448, "y": 160 } },
+    { "type": "hammerbro", "position": { "x": 480, "y": 160 } },
+    { "type": "koopa_green", "position": { "x": 256, "y": 192 } },
+    { "type": "koopa_green", "position": { "x": 272, "y": 192 } },
+    { "type": "goomba", "position": { "x": 544, "y": 192 } },
+    { "type": "goomba", "position": { "x": 560, "y": 192 } },
+    { "type": "hammerbro", "position": { "x": 768, "y": 160 } },
+    { "type": "koopa_red", "position": { "x": 864, "y": 192 } },
+    { "type": "hammerbro", "position": { "x": 1088, "y": 160 } },
+    { "type": "hammerbro", "position": { "x": 1120, "y": 160 } },
+    { "type": "koopa_green", "position": { "x": 1376, "y": 192 } },
+    { "type": "goomba", "position": { "x": 1536, "y": 192 } },
+    { "type": "goomba", "position": { "x": 1552, "y": 192 } },
+    { "type": "piranha", "position": { "x": 704, "y": 168 } },
+    { "type": "piranha", "position": { "x": 1200, "y": 168 } },
+    { "type": "questionblock", "position": { "x": 176, "y": 144 }, "properties": { "contents": "mushroom" } },
+    { "type": "questionblock", "position": { "x": 608, "y": 144 }, "properties": { "contents": "coin" } },
+    { "type": "questionblock", "position": { "x": 1024, "y": 144 }, "properties": { "contents": "fireflower" } },
+    { "type": "brick", "position": { "x": 592, "y": 144 } },
+    { "type": "brick", "position": { "x": 624, "y": 144 }, "properties": { "contents": "star" } },
+    { "type": "pipe", "position": { "x": 688, "y": 176 }, "properties": { "height": 2 } },
+    { "type": "pipe", "position": { "x": 1184, "y": 144 }, "properties": { "height": 4 } },
+    { "type": "flagpole", "position": { "x": 1888, "y": 48 } }
+  ], "warps": []
+}

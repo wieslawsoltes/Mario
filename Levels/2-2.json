@@ -1,0 +1,61 @@
+{
+  "id": "2-2",
+  "name": "World 2-2",
+  "world": 2,
+  "level": 2,
+  "width": 240,
+  "height": 15,
+  "type": "Underwater",
+  "timeLimit": 400,
+  "background": "underwater",
+  "music": "underwater",
+  "playerSpawn": { "x": 40, "y": 112 },
+  "tileLayers": [
+    { "name": "Background", "zOrder": 0, "tiles": "" },
+    { "name": "Main", "zOrder": 1, "tiles": "" }
+  ],
+  "entities": [
+    { "type": "blooper", "position": { "x": 256, "y": 96 } },
+    { "type": "blooper", "position": { "x": 480, "y": 80 } },
+    { "type": "cheep", "position": { "x": 352, "y": 128 } },
+    { "type": "cheep", "position": { "x": 400, "y": 64 } },
+    { "type": "cheep", "position": { "x": 560, "y": 112 } },
+    { "type": "blooper", "position": { "x": 720, "y": 96 } },
+    { "type": "cheep", "position": { "x": 800, "y": 80 } },
+    { "type": "cheep", "position": { "x": 880, "y": 144 } },
+    { "type": "blooper", "position": { "x": 1040, "y": 64 } },
+    { "type": "blooper", "position": { "x": 1120, "y": 112 } },
+    { "type": "cheep", "position": { "x": 1280, "y": 96 } },
+    { "type": "cheep", "position": { "x": 1360, "y": 48 } },
+    { "type": "blooper", "position": { "x": 1520, "y": 80 } },
+    { "type": "cheep", "position": { "x": 1680, "y": 128 } },
+    { "type": "blooper", "position": { "x": 1840, "y": 96 } },
+    { "type": "cheep", "position": { "x": 2000, "y": 64 } },
+    
+    { "type": "coin", "position": { "x": 192, "y": 112 } },
+    { "type": "coin", "position": { "x": 208, "y": 112 } },
+    { "type": "coin", "position": { "x": 224, "y": 112 } },
+    { "type": "coin", "position": { "x": 640, "y": 96 } },
+    { "type": "coin", "position": { "x": 656, "y": 96 } },
+    { "type": "coin", "position": { "x": 672, "y": 96 } },
+    { "type": "coin", "position": { "x": 1200, "y": 80 } },
+    { "type": "coin", "position": { "x": 1216, "y": 80 } },
+    { "type": "coin", "position": { "x": 1232, "y": 80 } },
+    { "type": "coin", "position": { "x": 1760, "y": 112 } },
+    { "type": "coin", "position": { "x": 1776, "y": 112 } },
+    { "type": "coin", "position": { "x": 1792, "y": 112 } },
+    
+    { "type": "whirlpool", "position": { "x": 960, "y": 176 } },
+    { "type": "whirlpool", "position": { "x": 1600, "y": 176 } },
+    
+    { "type": "pipe", "position": { "x": 2304, "y": 128 }, "properties": { "targetLevel": "2-2-exit", "targetPosition": { "x": 32, "y": 192 } } }
+  ],
+  "warps": [
+    {
+      "source": { "x": 2304, "y": 128 },
+      "targetLevel": "2-2-exit",
+      "target": { "x": 32, "y": 192 },
+      "entryDirection": "right"
+    }
+  ]
+}

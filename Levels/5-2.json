@@ -1,0 +1,28 @@
+{
+  "id": "5-2", "name": "World 5-2", "world": 5, "level": 2, "width": 256, "height": 15, "type": "Underground", "timeLimit": 400, "background": "underground", "music": "underground", "playerSpawn": { "x": 40, "y": 192 },
+  "tileLayers": [{ "name": "Main", "zOrder": 1, "tiles": "" }],
+  "entities": [
+    { "type": "buzzybeetle", "position": { "x": 256, "y": 192 } },
+    { "type": "buzzybeetle", "position": { "x": 272, "y": 192 } },
+    { "type": "goomba", "position": { "x": 480, "y": 192 } },
+    { "type": "goomba", "position": { "x": 496, "y": 192 } },
+    { "type": "koopa_green", "position": { "x": 704, "y": 192 } },
+    { "type": "buzzybeetle", "position": { "x": 928, "y": 192 } },
+    { "type": "buzzybeetle", "position": { "x": 944, "y": 192 } },
+    { "type": "buzzybeetle", "position": { "x": 960, "y": 192 } },
+    { "type": "goomba", "position": { "x": 1152, "y": 192 } },
+    { "type": "koopa_green", "position": { "x": 1376, "y": 192 } },
+    { "type": "buzzybeetle", "position": { "x": 1600, "y": 192 } },
+    { "type": "buzzybeetle", "position": { "x": 1616, "y": 192 } },
+    { "type": "piranha", "position": { "x": 608, "y": 168 } },
+    { "type": "piranha", "position": { "x": 1280, "y": 168 } },
+    { "type": "questionblock", "position": { "x": 176, "y": 144 }, "properties": { "contents": "mushroom" } },
+    { "type": "questionblock", "position": { "x": 800, "y": 144 }, "properties": { "contents": "coin" } },
+    { "type": "brick", "position": { "x": 784, "y": 144 } },
+    { "type": "brick", "position": { "x": 816, "y": 144 } },
+    { "type": "brick", "position": { "x": 1056, "y": 144 }, "properties": { "contents": "star" } },
+    { "type": "pipe", "position": { "x": 592, "y": 176 }, "properties": { "height": 2 } },
+    { "type": "pipe", "position": { "x": 1264, "y": 144 }, "properties": { "height": 4 } },
+    { "type": "liftplatform", "position": { "x": 1760, "y": 128 } }
+  ], "warps": []
+}

@@ -1,0 +1,80 @@
+{
+  "id": "1-1",
+  "name": "World 1-1",
+  "world": 1,
+  "level": 1,
+  "width": 224,
+  "height": 15,
+  "type": "Overworld",
+  "timeLimit": 400,
+  "background": "sky",
+  "music": "overworld",
+  "playerSpawn": { "x": 40, "y": 192 },
+  "tileLayers": [
+    {
+      "name": "Background",
+      "zOrder": 0,
+      "tiles": ""
+    },
+    {
+      "name": "Main",
+      "zOrder": 1,
+      "tiles": ""
+    },
+    {
+      "name": "Foreground",
+      "zOrder": 2,
+      "tiles": ""
+    }
+  ],
+  "entities": [
+    { "type": "goomba", "position": { "x": 352, "y": 192 } },
+    { "type": "goomba", "position": { "x": 640, "y": 192 } },
+    { "type": "goomba", "position": { "x": 816, "y": 192 } },
+    { "type": "goomba", "position": { "x": 832, "y": 192 } },
+    { "type": "koopa_green", "position": { "x": 1696, "y": 192 } },
+    { "type": "goomba", "position": { "x": 1264, "y": 192 } },
+    { "type": "goomba", "position": { "x": 1280, "y": 192 } },
+    { "type": "goomba", "position": { "x": 1552, "y": 64 } },
+    { "type": "goomba", "position": { "x": 1568, "y": 64 } },
+    { "type": "goomba", "position": { "x": 1824, "y": 192 } },
+    { "type": "goomba", "position": { "x": 1840, "y": 192 } },
+    { "type": "goomba", "position": { "x": 2048, "y": 192 } },
+    { "type": "goomba", "position": { "x": 2064, "y": 192 } },
+    { "type": "goomba", "position": { "x": 2784, "y": 192 } },
+    { "type": "goomba", "position": { "x": 2800, "y": 192 } },
+    
+    { "type": "questionblock", "position": { "x": 256, "y": 144 }, "properties": { "contents": "coin" } },
+    { "type": "questionblock", "position": { "x": 336, "y": 144 }, "properties": { "contents": "mushroom" } },
+    { "type": "questionblock", "position": { "x": 352, "y": 144 }, "properties": { "contents": "coin" } },
+    { "type": "questionblock", "position": { "x": 368, "y": 144 }, "properties": { "contents": "coin" } },
+    { "type": "questionblock", "position": { "x": 352, "y": 80 }, "properties": { "contents": "coin" } },
+    
+    { "type": "brick", "position": { "x": 320, "y": 144 } },
+    { "type": "brick", "position": { "x": 384, "y": 144 } },
+    
+    { "type": "questionblock", "position": { "x": 1248, "y": 144 }, "properties": { "contents": "mushroom" } },
+    { "type": "brick", "position": { "x": 1264, "y": 144 }, "properties": { "contents": "star" } },
+    
+    { "type": "hiddenblock", "position": { "x": 1024, "y": 144 }, "properties": { "contents": "1up" } },
+    
+    { "type": "pipe", "position": { "x": 448, "y": 176 }, "properties": { "height": 2 } },
+    { "type": "pipe", "position": { "x": 608, "y": 160 }, "properties": { "height": 3 } },
+    { "type": "pipe", "position": { "x": 736, "y": 144 }, "properties": { "height": 4, "targetLevel": "1-1-bonus", "targetPosition": { "x": 32, "y": 160 } } },
+    { "type": "pipe", "position": { "x": 912, "y": 144 }, "properties": { "height": 4 } },
+    
+    { "type": "pipe", "position": { "x": 2608, "y": 176 }, "properties": { "height": 2 } },
+    { "type": "pipe", "position": { "x": 2864, "y": 176 }, "properties": { "height": 2 } },
+    
+    { "type": "flagpole", "position": { "x": 3176, "y": 48 } },
+    { "type": "castle", "position": { "x": 3232, "y": 160 } }
+  ],
+  "warps": [
+    {
+      "source": { "x": 736, "y": 176 },
+      "targetLevel": "1-1-bonus",
+      "target": { "x": 32, "y": 160 },
+      "entryDirection": "down"
+    }
+  ]
+}
